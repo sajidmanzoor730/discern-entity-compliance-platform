@@ -5,4 +5,4 @@
 
 Use non-production entity records and credentials for development. Treat jurisdiction-specific filing rules as inputs requiring independent validation; do not infer legal compliance from a successful application build.
 
-**Verification checklist:** Test ambiguous entity matches, missing identifiers and duplicate records; keep uncertain matches separate for manual review.
+**How to verify:** A review fixture should identify the jurisdiction, reference source, effective date and the expected determination. Use a separate “unknown” result for missing or conflicting evidence rather than mapping it to compliant or non-compliant.
